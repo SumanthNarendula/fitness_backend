@@ -11,7 +11,7 @@ import java.util.List;
 
 @CrossOrigin(origins = "http://localhost:5173")
 @RestController
-@RequestMapping("/api/workouts")
+@RequestMapping("/user/api/workouts")
 public class WorkoutLogController {
 
     @Autowired
